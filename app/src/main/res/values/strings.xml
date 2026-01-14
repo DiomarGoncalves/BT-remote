@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">BT Remote</string>
+    <string name="mode_receiver">Modo Receptor (Multimídia)</string>
+    <string name="mode_transmitter">Modo Transmissor (Controle)</string>
+    <string name="connect">Conectar</string>
+    <string name="receiver_running">Receptor ativo — aguardando conexão</string>
+<string name="player_mode">Player (USB)</string>
+<string name="settings">Configurações</string>
+<string name="dark_mode">Modo escuro</string>
+<string name="author_label">Criado por: Alpha Devs</string>
+<string name="select_usb_folder">Selecionar pasta do USB</string>
+<string name="no_folder_selected">Nenhuma pasta selecionada</string>
+<string name="now_playing">Tocando:</string>
+<string name="tip_spotify">Dica: para controlar Spotify/YouTube Music na multimídia, abra o app e dê play — os botões Play/Next/Prev/Seek do controle funcionam no app que estiver tocando.</string>
+</resources>
